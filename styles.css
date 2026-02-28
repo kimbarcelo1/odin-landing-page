@@ -120,3 +120,27 @@ a {
     border-radius: 15px;
     margin-bottom: 10px;
 }
+
+.quote-section {
+    background-color: #E5E7EB;
+    padding: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+figure {
+    max-width: 50%;
+}
+
+.quote {
+    font-size: 36px;
+    font-weight: 300;
+    color: #1F2937;
+}
+
+.author {
+    display: flex;
+    justify-content: flex-end;
+    font-size: 24px;
+}
