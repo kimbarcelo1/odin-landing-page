@@ -28,7 +28,7 @@ body {
 	padding: 20px;
 }
 
-.logo {
+.hero-logo-text {
 	font-size: 24px;
 	color: #f9faf8;
 }
@@ -143,4 +143,25 @@ figure {
     display: flex;
     justify-content: flex-end;
     font-size: 24px;
+}
+
+.call-to-action {
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    background-color: #3882f6;
+    margin: 100px 200px;
+    border-radius: 15px;
+    padding: 50px;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.cta-title,
+.cta-description {
+    margin: 0;
+}
+
+.cta-btn {
+    border: solid 2px white;
 }
