@@ -1,0 +1,48 @@
+body {
+	font-family: "Roboto", Arial;
+}
+
+.dark-background {
+	background-color: #1f2937;
+}
+
+.secondary-text {
+	font-size: 18px;
+	color: #e5e7eb;
+}
+
+.container {
+	display: flex;
+	flex-direction: column;
+}
+
+.header,
+.footer {
+	display: flex;
+	flex: 1;
+	justify-content: space-around;
+	align-items: center;
+}
+
+.footer {
+	padding: 20px;
+}
+
+.logo {
+	font-size: 24px;
+	color: #f9faf8;
+}
+
+ol {
+	list-style-type: none;
+}
+
+a {
+	color: #e5e7eb;
+	text-decoration: none;
+}
+
+.header-links {
+	display: flex;
+	gap: 20px;
+}
